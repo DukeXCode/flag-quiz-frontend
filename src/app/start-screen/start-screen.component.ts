@@ -1,4 +1,9 @@
-import { Component, EventEmitter, Output } from '@angular/core';
+import {
+  Component,
+  EventEmitter,
+  Output,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 
 export type QuizMode = 'infinite' | 'limited';
 
@@ -6,6 +11,7 @@ export type QuizMode = 'infinite' | 'limited';
   selector: 'app-start-screen',
   imports: [],
   templateUrl: './start-screen.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './start-screen.component.scss',
 })
 export class StartScreenComponent {

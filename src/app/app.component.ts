@@ -1,17 +1,25 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { QuizStepComponent } from './quiz-step/quiz-step.component';
-import { StartScreenComponent, QuizMode } from './start-screen/start-screen.component';
+import {
+  StartScreenComponent,
+  QuizMode,
+} from './start-screen/start-screen.component';
 import { GameOverComponent } from './game-over/game-over.component';
 import { CountryService } from './model/country.service';
 import { Country } from './model/country';
 
-
 @Component({
-    selector: 'app-root',
-    imports: [RouterOutlet, QuizStepComponent, StartScreenComponent, GameOverComponent],
-    templateUrl: './app.component.html',
-    styleUrl: './app.component.scss'
+  selector: 'app-root',
+  imports: [
+    RouterOutlet,
+    QuizStepComponent,
+    StartScreenComponent,
+    GameOverComponent,
+  ],
+  templateUrl: './app.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  styleUrl: './app.component.scss',
 })
 export class AppComponent implements OnInit {
   protected countries: Country[] = [];
