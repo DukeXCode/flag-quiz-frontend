@@ -1,9 +1,17 @@
-import { Component, EventEmitter, HostListener, Input, Output } from '@angular/core';
+import {
+  Component,
+  EventEmitter,
+  HostListener,
+  Input,
+  Output,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 
 @Component({
   selector: 'app-game-over',
   imports: [],
   templateUrl: './game-over.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './game-over.component.scss',
 })
 export class GameOverComponent {

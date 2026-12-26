@@ -1,14 +1,23 @@
-import { Component, EventEmitter, HostListener, Input, OnInit, Output } from '@angular/core';
+import {
+  Component,
+  EventEmitter,
+  HostListener,
+  Input,
+  OnInit,
+  Output,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { Country } from '../model/country';
 import { Answer } from '../model/answer';
 import { AnswerDataService } from '../model/answer-data.service';
 import { AnswerData } from '../model/answer-data';
 
 @Component({
-    selector: 'app-quiz-step',
-    imports: [],
-    templateUrl: './quiz-step.component.html',
-    styleUrl: './quiz-step.component.scss'
+  selector: 'app-quiz-step',
+  imports: [],
+  templateUrl: './quiz-step.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  styleUrl: './quiz-step.component.scss',
 })
 export class QuizStepComponent implements OnInit {
   constructor(private answerDataService: AnswerDataService) {}
